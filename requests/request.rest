@@ -8,3 +8,12 @@ Content-Type: application/json
   "name": "Robert Gabriel",
   "number": "000111222"
 }
+
+###
+POST https://part3-full-stack-ztmk.onrender.com/api/persons
+Content-Type: application/json
+
+{
+  "name": "Robert Gabriel",
+  "number": "000111222"
+}
